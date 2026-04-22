@@ -1,0 +1,12 @@
+div {
+    height: 200px;
+    width: 200px;
+    overflow: hidden; /* prevents overflow */
+    border: 1px solid #000;
+}
+
+#image {
+    height: 100%;
+    width: 100%;
+    object-fit: cover; /* keeps image nicely filled */
+}
